@@ -6,6 +6,12 @@ updates:
       interval: weekly
     commit-message:
       prefix: build
+    # Indirect modules too, all in one PR; the go directive is still bumped by hand.
+    allow:
+      - dependency-type: all
+    groups:
+      gomod:
+        patterns: ["*"]
   # Keeps actions on their major tags, such as @v7.
   - package-ecosystem: github-actions
     directory: /
