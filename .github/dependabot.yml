@@ -6,6 +6,7 @@ updates:
       interval: weekly
     commit-message:
       prefix: build
+      include: scope
     # Indirect modules too, all in one PR; the go directive is still bumped by hand.
     allow:
       - dependency-type: all
@@ -19,3 +20,7 @@ updates:
       interval: weekly
     commit-message:
       prefix: ci
+      include: scope
+    groups:
+      github-actions:
+        patterns: ["*"]
