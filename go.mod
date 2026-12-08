@@ -1,6 +1,6 @@
 module github.com/Monska85/PDF-Unseal
 
-go 1.27.5
+go 1.27.4
 
 require (
 	github.com/lxn/walk v0.0.0-20210112085537-c389da54e794
